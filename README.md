@@ -7,6 +7,17 @@ A guide to fun, small-scale campings in the Netherlands, in Dutch (`/`) and Engl
 - **Admin** at `/admin` (Dutch) to edit campings, upload photos, add reviews and add new campings with AI.
 - **Self-contained.** The map, fonts and illustrations are served from your own server. Visitors' browsers make no requests to third parties.
 
+## Run in a container (Coolify)
+
+The `Dockerfile` runs the site on any Docker platform. The platform's proxy takes care of HTTPS, certificates and the www redirect.
+
+- **Port:** 3000. **Volume:** `/data/uploads` for photos. **Database:** its own PostgreSQL.
+- **Environment:** `DATABASE_URL`, `SITE_URL` (for example `https://example.nl`) and `ENCRYPTION_KEY` (`openssl rand -base64 32`; keep a copy and never change it).
+- **First start:** updates the database, loads the starting list of campings and builds the pages from it, which takes a minute or two. `/api/health` answers 200 when the site is ready.
+- **Admin account:** run `node_modules/.bin/tsx scripts/admin.ts create-user you@example.com` in the container's terminal.
+
+Updates and backups are done by the platform, so the update button under **Systeem** does not work here. `deploy/install.sh` below is for a server that runs only this site.
+
 ## Install on Ubuntu 26.04
 
 Point the domain's DNS records at the server first, then run as root:
