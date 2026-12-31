@@ -1,0 +1,3125 @@
+[
+ {
+  "slug": "de-recreatie",
+  "name": "Camping De ReCreatie",
+  "town": "Leusden",
+  "province": "Utrecht",
+  "address": "Doornseweg 29b, 3832 RM Leusden",
+  "lat": 52.11383,
+  "lng": 5.36533,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "restaurant",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A creative forest camping on the Utrechtse Heuvelrug that thinks of itself as a small village in the making. Life centres on a village square with a bar, and at weekends a bonfire.",
+  "descriptionNl": "Een creatieve boscamping op de Utrechtse Heuvelrug die zichzelf ziet als een dorpje in wording. Alles draait om het dorpsplein met een bar, en in het weekend brandt er een kampvuur.",
+  "highlightsEn": [
+   "Village square with bar and weekend bonfire",
+   "Restaurant, fresh bread and ice cream",
+   "Tipi wagons, safari tents and a rental camper",
+   "Swing, skelters, table tennis and sandpit"
+  ],
+  "highlightsNl": [
+   "Dorpsplein met bar en kampvuur in het weekend",
+   "Restaurant, vers brood en ijs",
+   "Tipiwagens, safaritenten en een huurcamper",
+   "Schommel, skelters, tafeltennis en zandbak"
+  ],
+  "pitchesEn": "Up to 60 pitches, about 125 m² each",
+  "pitchesNl": "Maximaal 60 plaatsen van ongeveer 125 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €27",
+  "priceNl": "Ongeveer €27",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-de-recreatie/"
+   }
+  ]
+ },
+ {
+  "slug": "mariahoeve",
+  "name": "Landgoed Mariahoeve",
+  "town": "Papenvoort",
+  "province": "Drenthe",
+  "address": "Papenvoort 2, 9447 TV Papenvoort",
+  "lat": 52.95685,
+  "lng": 6.69449,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "swim",
+   "rentals",
+   "quiet",
+   "carfree",
+   "dogs"
+  ],
+  "descriptionEn": "A spacious, car-free nature estate where even a holiday weekend can feel empty. In the evening small campfires dot the fields, sometimes with a guitar. Children build huts in the woods and play around the pond instead of in a playground.",
+  "descriptionNl": "Een ruim, autovrij natuurlandgoed waar het zelfs in een vakantieweekend leeg kan aanvoelen. 's Avonds branden er kleine kampvuren op de velden, soms met een gitaar erbij. Kinderen bouwen hutten in het bos en spelen bij de vijver in plaats van in een speeltuin.",
+  "highlightsEn": [
+   "Car-free: park centrally and walk to your pitch",
+   "Pond for swimming and boating",
+   "Pipo wagons, a yurt and tipis to rent",
+   "Some pitches are several hundred metres from the showers"
+  ],
+  "highlightsNl": [
+   "Autovrij: centraal parkeren en lopen naar je plek",
+   "Vijver om te zwemmen en te varen",
+   "Pipowagens, een yurt en tipi's te huur",
+   "Sommige plekken liggen een paar honderd meter van de douches"
+  ],
+  "pitchesEn": "Up to 60 pitches",
+  "pitchesNl": "Maximaal 60 plaatsen",
+  "seasonEn": "Open all year",
+  "seasonNl": "Het hele jaar open",
+  "priceEn": "About €15",
+  "priceNl": "Ongeveer €15",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.landgoedmariahoeve.com",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/natuurkampeerterrein-landgoed-mariahoeve/"
+   }
+  ]
+ },
+ {
+  "slug": "netl-kallumaan",
+  "name": "Netl camping Kallumaan",
+  "town": "Kraggenburg",
+  "province": "Flevoland",
+  "address": "Leemringweg 19, 8317 RD Kraggenburg",
+  "lat": 52.68303,
+  "lng": 5.8736,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "lake",
+  "dogs": "no",
+  "amenities": [
+   "campfire",
+   "swim",
+   "restaurant",
+   "kids"
+  ],
+  "descriptionEn": "The camping of Netl, \"the wildest garden\". Pitches lie between green fields, bamboo forest, little beaches and a nature reserve, with swimming, walking and live music close by.",
+  "descriptionNl": "De camping van Netl, 'de wildste tuin'. De plekken liggen tussen groene velden, bamboebos, strandjes en een natuurgebied, met zwemmen, wandelen en livemuziek vlakbij.",
+  "highlightsEn": [
+   "Beaches and natural swimming water",
+   "Bamboo forest and nature reserve",
+   "Live music and a restaurant on site",
+   "Playground, bike rental and campfire area"
+  ],
+  "highlightsNl": [
+   "Strandjes en natuurlijk zwemwater",
+   "Bamboebos en natuurgebied",
+   "Livemuziek en een restaurant op het terrein",
+   "Speeltuin, fietsverhuur en kampvuurplaats"
+  ],
+  "pitchesEn": "Up to 259 pitches",
+  "pitchesNl": "Maximaal 259 plaatsen",
+  "seasonEn": "About April to early October",
+  "seasonNl": "Ongeveer april tot begin oktober",
+  "priceEn": "About €41 per night for 2",
+  "priceNl": "Ongeveer €41 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.netl.nl/campingkallumaan",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/51418"
+   }
+  ]
+ },
+ {
+  "slug": "fraai",
+  "name": "Camping Fraai",
+  "town": "Haulerwijk",
+  "province": "Friesland",
+  "address": "Hoofdweg Boven 41, 8433 LC Haulerwijk",
+  "lat": 53.06572,
+  "lng": 6.32301,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "restaurant",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A small, original minicamping hidden just outside Haulerwijk, where Friesland, Drenthe and Groningen meet. Expect a retro feel: pipo wagons, a little pond, campfires and a tea garden.",
+  "descriptionNl": "Een kleine, originele minicamping verstopt net buiten Haulerwijk, waar Friesland, Drenthe en Groningen elkaar raken. Reken op een retrosfeer: pipowagens, een vijvertje, kampvuren en een theetuin.",
+  "highlightsEn": [
+   "Campfire allowed at your own pitch",
+   "Tea house and a shared lounge in the old horse stable",
+   "Woonwagen, vintage caravans and other odd places to sleep",
+   "Trampolines, skelter and indoor play space"
+  ],
+  "highlightsNl": [
+   "Kampvuur toegestaan op je eigen plek",
+   "Theehuis en een gezamenlijke lounge in de oude paardenstal",
+   "Woonwagen, vintage caravans en andere bijzondere slaapplekken",
+   "Trampolines, skelter en binnenspeelruimte"
+  ],
+  "pitchesEn": "About 20 spacious pitches",
+  "pitchesNl": "Ongeveer 20 ruime plaatsen",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €17",
+  "priceNl": "Ongeveer €17",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-fraai-2/"
+   }
+  ]
+ },
+ {
+  "slug": "buitenland",
+  "name": "Camping Buitenland",
+  "town": "Veenoord",
+  "province": "Drenthe",
+  "address": "Stieltjeskanaal 14, 7764 AJ Veenoord",
+  "lat": 52.69325,
+  "lng": 6.85481,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "lake",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "pool",
+   "hottub",
+   "dogs"
+  ],
+  "descriptionEn": "Cosy, creative and a bit eccentric. Five friends from Amsterdam started this boho camp on nine hectares between a small lake and the forest, and invited self-builders to design the holiday homes.",
+  "descriptionNl": "Gezellig, creatief en een tikje eigenzinnig. Vijf vrienden uit Amsterdam begonnen dit bohokamp op negen hectare tussen een meertje en het bos, en nodigden zelfbouwers uit om de vakantiehuisjes te ontwerpen.",
+  "highlightsEn": [
+   "BuitenBar, the shared living room of the camp",
+   "Swimming pool, lake and hot tubs",
+   "Architect-designed and self-built cabins",
+   "Hosts its own festival for young and old"
+  ],
+  "highlightsNl": [
+   "BuitenBar, de gezamenlijke huiskamer van het kamp",
+   "Zwembad, meer en hottubs",
+   "Door architecten ontworpen en zelfgebouwde huisjes",
+   "Organiseert een eigen festival voor jong en oud"
+  ],
+  "pitchesEn": "Up to 100 pitches, campers up to 6 m",
+  "pitchesNl": "Maximaal 100 plaatsen, campers tot 6 m",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €42 per night for 2",
+  "priceNl": "Ongeveer €42 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.buitenland.com/",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/79504"
+   },
+   {
+    "label": "Barts Boekje",
+    "url": "https://www.bartsboekje.com/camping-buitenland/"
+   }
+  ]
+ },
+ {
+  "slug": "zeeburg",
+  "name": "Camping Zeeburg",
+  "town": "Amsterdam",
+  "province": "Noord-Holland",
+  "address": "Zuider IJdijk 20, 1095 KN Amsterdam",
+  "lat": 52.36549,
+  "lng": 4.95851,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "city",
+  "dogs": "yes",
+  "amenities": [
+   "restaurant",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A green city camping on the water, about 15 minutes by bike from the centre of Amsterdam. International, lively and independent, with a big café terrace and colourful cabins.",
+  "descriptionNl": "Een groene stadscamping aan het water, ongeveer 15 minuten fietsen van het centrum van Amsterdam. Internationaal, levendig en eigenzinnig, met een groot caféterras en kleurrijke huisjes.",
+  "highlightsEn": [
+   "Café-restaurant with a green terrace",
+   "Bike and kayak rental",
+   "Eco-cabins, wagonettes and IJ-pods",
+   "Tram into the city nearby; stays of up to 7 nights"
+  ],
+  "highlightsNl": [
+   "Café-restaurant met een groen terras",
+   "Fiets- en kajakverhuur",
+   "Eco-cabins, wagonettes en IJ-pods",
+   "Tram naar de stad vlakbij; verblijf maximaal 7 nachten"
+  ],
+  "pitchesEn": "Up to 100 pitches, plus tents",
+  "pitchesNl": "Maximaal 100 plaatsen, plus tenten",
+  "seasonEn": "Open all year",
+  "seasonNl": "Het hele jaar open",
+  "priceEn": "About €47 per night for 2",
+  "priceNl": "Ongeveer €47 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.campingzeeburg.nl",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/7824"
+   }
+  ]
+ },
+ {
+  "slug": "ons-wijland",
+  "name": "Camping Ons Wijland",
+  "town": "Oud Ade",
+  "province": "Zuid-Holland",
+  "address": "Hofdijklaan 33, 2374 BS Oud Ade",
+  "lat": 52.16757,
+  "lng": 4.54784,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "swim",
+   "rentals",
+   "kids",
+   "carfree",
+   "dogs"
+  ],
+  "descriptionEn": "A small, sociable camping in the polder on the edge of Leiden. Families, couples and solo travellers mix around the campfire and the boules court, and because it is car-free children can roam.",
+  "descriptionNl": "Een kleine, gezellige camping in de polder aan de rand van Leiden. Gezinnen, stellen en alleenreizenden ontmoeten elkaar bij het kampvuur en de jeu-de-boulesbaan, en omdat het autovrij is kunnen kinderen vrij rondlopen.",
+  "highlightsEn": [
+   "SUP boards and a rowing boat to use",
+   "Air trampoline, water playground and skate track",
+   "Polderloods lounge for rainy days",
+   "Hihahut cabins and a converted SRV shop van to sleep in"
+  ],
+  "highlightsNl": [
+   "Supboards en een roeiboot om te gebruiken",
+   "Airtrampoline, waterspeelplaats en skatebaan",
+   "Polderloods als lounge voor regenachtige dagen",
+   "Hihahutten en een omgebouwde SRV-wagen om in te slapen"
+  ],
+  "pitchesEn": "Up to 60 pitches, about 100 m² each",
+  "pitchesNl": "Maximaal 60 plaatsen van ongeveer 100 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €33",
+  "priceNl": "Ongeveer €33",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.onswijland.nl/",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/ons-wijland/"
+   }
+  ]
+ },
+ {
+  "slug": "lolotte",
+  "name": "Camping Lolotte",
+  "town": "Neede",
+  "province": "Gelderland",
+  "address": "Deldenseweg 6, 7161 MA Neede",
+  "lat": 52.15,
+  "lng": 6.612,
+  "approx": true,
+  "agePolicy": "all",
+  "ageNoteEn": "Made for families with children up to about 10. Pitches are grouped by the age of the children.",
+  "ageNoteNl": "Gemaakt voor gezinnen met kinderen tot ongeveer 10 jaar. De plekken zijn ingedeeld op leeftijd van de kinderen.",
+  "setting": "lake",
+  "dogs": "unknown",
+  "amenities": [
+   "campfire",
+   "restaurant",
+   "rentals",
+   "kids",
+   "pool",
+   "carfree"
+  ],
+  "descriptionEn": "A real children's camping with a festival feel: tall grass, a pond in the middle, and mud to play in. Every pitch has its own fire spot. Fun and lively, so not the place for silence.",
+  "descriptionNl": "Een echte kindercamping met festivalsfeer: hoog gras, een vijver in het midden en modder om in te spelen. Elke plek heeft een eigen vuurplaats. Gezellig en levendig, dus niet de plek voor stilte.",
+  "highlightsEn": [
+   "Own campfire spot at every pitch",
+   "Mud play, climbing wall and boats on the pond",
+   "Outdoor pool with paddling pool",
+   "Café-bar, warm bread and a weekly shared dinner in high season"
+  ],
+  "highlightsNl": [
+   "Eigen kampvuurplek bij elke plaats",
+   "Modderspel, klimwand en bootjes op de vijver",
+   "Buitenzwembad met peuterbad",
+   "Café-bar, warm brood en in het hoogseizoen wekelijks samen eten"
+  ],
+  "pitchesEn": "160 car-free pitches, mainly for tents and folding campers",
+  "pitchesNl": "160 autovrije plaatsen, vooral voor tenten en vouwwagens",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "",
+  "priceNl": "",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.campinglolotte.nl/",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/camping-lolotte/"
+   },
+   {
+    "label": "Go-Kids",
+    "url": "https://go-kids.nl/twente/overnachten/kindercamping-lolotte"
+   }
+  ]
+ },
+ {
+  "slug": "dijk-en-meer",
+  "name": "Camping Dijk en Meer",
+  "town": "Andijk",
+  "province": "Noord-Holland",
+  "address": "Proefpolder 330, 1619 EH Andijk",
+  "lat": 52.75362,
+  "lng": 5.19945,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "coast",
+  "dogs": "no",
+  "amenities": [
+   "campfire",
+   "restaurant",
+   "rentals",
+   "kids"
+  ],
+  "descriptionEn": "A free-spirited, festival-like family camping on the IJsselmeer. Reception is an old Viennese tram, and evenings often end around a fire with live guitar.",
+  "descriptionNl": "Een vrijgevochten, festivalachtige gezinscamping aan het IJsselmeer. De receptie is een oude Weense tram, en de avonden eindigen vaak rond een vuur met livegitaar.",
+  "highlightsEn": [
+   "Yoga, sound bowls, breathwork and workshops",
+   "Restaurant on site",
+   "Pony riding, bouncy castle and playground",
+   "Pipo wagons and a tiny house"
+  ],
+  "highlightsNl": [
+   "Yoga, klankschalen, ademwerk en workshops",
+   "Restaurant op het terrein",
+   "Ponyrijden, springkussen en speeltuin",
+   "Pipowagens en een tiny house"
+  ],
+  "pitchesEn": "100 to 150 pitches",
+  "pitchesNl": "100 tot 150 plaatsen",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €23",
+  "priceNl": "Ongeveer €23",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://campingdijkenmeer.nl",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-dijk-meer/"
+   }
+  ]
+ },
+ {
+  "slug": "t-schinkel",
+  "name": "Camping 't Schinkel",
+  "town": "Hoenderloo",
+  "province": "Gelderland",
+  "address": "Miggelenbergweg 60, 7351 BP Hoenderloo",
+  "lat": 52.12871,
+  "lng": 5.90343,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A classic Veluwe family camping in the woods near Hoenderloo, with a Children's Kingdom, a swimming pond and its own restaurant. A handy base for walking and cycling on the Veluwe.",
+  "descriptionNl": "Een klassieke Veluwse gezinscamping in de bossen bij Hoenderloo, met een Kinderkoninkrijk, een zwemvijver en een eigen restaurant. Een handige uitvalsbasis om te wandelen en fietsen op de Veluwe.",
+  "highlightsEn": [
+   "Hofvijver swimming pond",
+   "Restaurant De Smulschuur",
+   "Playground and children's kingdom"
+  ],
+  "highlightsNl": [
+   "Zwemvijver de Hofvijver",
+   "Restaurant De Smulschuur",
+   "Speeltuin en kinderkoninkrijk"
+  ],
+  "pitchesEn": "Up to 100 pitches on grass",
+  "pitchesNl": "Maximaal 100 plaatsen op gras",
+  "seasonEn": "About April to September",
+  "seasonNl": "Ongeveer april tot september",
+  "priceEn": "About €26 per night for 2",
+  "priceNl": "Ongeveer €26 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "http://www.hetschinkel.nl",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/26232"
+   }
+  ]
+ },
+ {
+  "slug": "hartje-groen",
+  "name": "Camping Hartje Groen & De Boshut",
+  "town": "Schaijk",
+  "province": "Noord-Brabant",
+  "address": "Udensedreef 14, 5374 RK Schaijk",
+  "lat": 51.72661,
+  "lng": 5.63151,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "Family camping. No large groups: at most two families together.",
+  "ageNoteNl": "Gezinscamping. Geen grote groepen: maximaal twee gezinnen samen.",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A warm, stylish nature camping hidden in the woods of De Maashorst. De Boshut is its terrace and eating place, with an open fire for colder days.",
+  "descriptionNl": "Een warme, stijlvolle natuurcamping verstopt in de bossen van De Maashorst. De Boshut is het terras en de eetplek, met een open haard voor koudere dagen.",
+  "highlightsEn": [
+   "De Boshut eatery and wood-fired pizza evenings",
+   "Play pond, cable way and indoor playroom",
+   "Living room with a library, open day and night",
+   "Field huts, log cabins and a forester's house"
+  ],
+  "highlightsNl": [
+   "Eetcafé De Boshut en pizza-avonden uit de houtoven",
+   "Speelvijver, kabelbaan en binnenspeelkamer",
+   "Huiskamer met bibliotheek, dag en nacht open",
+   "Veldhutten, blokhutten en een boswachtershuis"
+  ],
+  "pitchesEn": "65 pitches plus 11 hiker spots",
+  "pitchesNl": "65 plaatsen plus 11 trekkersplekken",
+  "seasonEn": "Open all year",
+  "seasonNl": "Het hele jaar open",
+  "priceEn": "About €29",
+  "priceNl": "Ongeveer €29",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.hartjegroen.com",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/charme-camping-hartje-groen/"
+   },
+   {
+    "label": "Visit Brabant",
+    "url": "https://www.visitbrabant.com/en/locations/412244296/charme-camping-hartje-groen-de-boshut"
+   }
+  ]
+ },
+ {
+  "slug": "de-lievelinge",
+  "name": "Camping De Lievelinge",
+  "town": "Vuren",
+  "province": "Gelderland",
+  "address": "Haarweg 6, 4214 KL Vuren",
+  "lat": 51.84582,
+  "lng": 5.0398,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "lake",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "hottub",
+   "dogs"
+  ],
+  "descriptionEn": "Less a campsite than an experience: a hippie-style camping \"without rules\" that is lively, sometimes loud, and full of odd things to discover. Sleep in a school bus or a treehouse dome, eat from the kitchen garden, and stay late at the bar.",
+  "descriptionNl": "Eerder een belevenis dan een camping: een hippie-achtige camping 'zonder regels' die levendig is, soms luid, en vol vreemde dingen om te ontdekken. Slaap in een schoolbus of een boomhutkoepel, eet uit de moestuin en blijf lang hangen aan de bar.",
+  "highlightsEn": [
+   "Swimming lake with private beach",
+   "Restaurant Kees & Kwartel and the Junglebar",
+   "Play church, antique carousel and a ten-hectare playground",
+   "Often full at weekends, so book ahead"
+  ],
+  "highlightsNl": [
+   "Zwemmeer met eigen strand",
+   "Restaurant Kees & Kwartel en de Junglebar",
+   "Speelkerk, antieke draaimolen en een speelterrein van tien hectare",
+   "In het weekend vaak vol, dus reserveer op tijd"
+  ],
+  "pitchesEn": "Up to 140 pitches",
+  "pitchesNl": "Maximaal 140 plaatsen",
+  "seasonEn": "About April to October",
+  "seasonNl": "Ongeveer april tot oktober",
+  "priceEn": "About €40 to €43 per night for 2",
+  "priceNl": "Ongeveer €40 tot €43 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.lievelinge.nl",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/netherlands/gelderland/vuren/196535/camping-de-lievelinge.md"
+   },
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campingtip-camping-de-lievelinge-vuren/"
+   },
+   {
+    "label": "Go-Kids",
+    "url": "https://go-kids.nl/rotterdam/overnachten/de-lievelinge-camping-kampeerterrein-vuren"
+   }
+  ]
+ },
+ {
+  "slug": "morgenrood",
+  "name": "Morgenrood (Nivon)",
+  "town": "Oisterwijk",
+  "province": "Noord-Brabant",
+  "address": "Scheibaan 15, 5062 TM Oisterwijk",
+  "lat": 51.568,
+  "lng": 5.23396,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A simple, shady nature camping run by Nivon volunteers, in the forest between the Oisterwijk fens and the Kampina heath. No marked pitches and basic facilities, but the walking starts at your tent.",
+  "descriptionNl": "Een eenvoudige, schaduwrijke natuurcamping die door Nivon-vrijwilligers wordt gerund, in het bos tussen de Oisterwijkse Vennen en de Kampina. Geen afgebakende plekken en basisvoorzieningen, maar de wandeling begint bij je tent.",
+  "highlightsEn": [
+   "Between the Oisterwijkse Vennen and Kampina",
+   "Children's activities by volunteers in the holidays",
+   "Discount for Nivon members",
+   "Nature camping card needed, sold on site"
+  ],
+  "highlightsNl": [
+   "Tussen de Oisterwijkse Vennen en de Kampina",
+   "Kinderactiviteiten door vrijwilligers in de vakanties",
+   "Korting voor Nivon-leden",
+   "Natuurkampeerkaart nodig, ter plekke te koop"
+  ],
+  "pitchesEn": "About 10 camper places, campers up to 7 m",
+  "pitchesNl": "Ongeveer 10 camperplaatsen, campers tot 7 m",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €22 per night for 2",
+  "priceNl": "Ongeveer €22 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/30251"
+   }
+  ]
+ },
+ {
+  "slug": "buitenhof",
+  "name": "Buitenhof Hilvarenbeek",
+  "town": "Esbeek",
+  "province": "Noord-Brabant",
+  "address": "Esbeekseweg 6, 5081 ED Esbeek",
+  "lat": 51.47258,
+  "lng": 5.14209,
+  "approx": false,
+  "agePolicy": "unknown",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "An atmospheric nature camping on the grounds of De Groene Koepel, in the Kempen landscape south of Hilvarenbeek. Beautifully laid out, with lots of space and good facilities.",
+  "descriptionNl": "Een sfeervolle natuurcamping op het terrein van De Groene Koepel, in het Kempische landschap ten zuiden van Hilvarenbeek. Mooi aangelegd, met veel ruimte en goede voorzieningen.",
+  "highlightsEn": [
+   "Walking and cycling from the site",
+   "Village about 2 km away",
+   "Nature camping card needed, sold on site"
+  ],
+  "highlightsNl": [
+   "Wandelen en fietsen vanaf de camping",
+   "Dorp op ongeveer 2 km",
+   "Natuurkampeerkaart nodig, ter plekke te koop"
+  ],
+  "pitchesEn": "",
+  "pitchesNl": "",
+  "seasonEn": "30 March to 1 November",
+  "seasonNl": "30 maart tot 1 november",
+  "priceEn": "About €22 per night for 2",
+  "priceNl": "Ongeveer €22 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/netherlands/north-brabant/hilvarenbeek/94410/natuurkampeerterrein-buitenhof"
+   }
+  ]
+ },
+ {
+  "slug": "quadenoord",
+  "name": "Quadenoord",
+  "town": "Renkum",
+  "province": "Gelderland",
+  "address": "Quadenoord 4, 6871 NG Renkum",
+  "lat": 51.99764,
+  "lng": 5.73518,
+  "approx": false,
+  "agePolicy": "unknown",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "Back to basics on a forest estate. No electricity and no wifi, just a wildflower meadow, a campfire, and walking in every direction.",
+  "descriptionNl": "Terug naar de basis op een boslandgoed. Geen stroom en geen wifi, alleen een bloemenweide, een kampvuur en wandelpaden in alle richtingen.",
+  "highlightsEn": [
+   "Campfire allowed",
+   "Wildflower meadow with pasture views",
+   "No power, wifi or shop",
+   "Nature camping card needed"
+  ],
+  "highlightsNl": [
+   "Kampvuur toegestaan",
+   "Bloemenweide met uitzicht over de weilanden",
+   "Geen stroom, wifi of winkel",
+   "Natuurkampeerkaart nodig"
+  ],
+  "pitchesEn": "Up to 60 pitches, campers up to 7 m",
+  "pitchesNl": "Maximaal 60 plaatsen, campers tot 7 m",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €36 to €41 per night for 2",
+  "priceNl": "Ongeveer €36 tot €41 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/netherlands/gelderland/renkum/84129/natuurkampeerterein-quadenoord.md"
+   }
+  ]
+ },
+ {
+  "slug": "noorderloo",
+  "name": "Camping Noorderloo",
+  "town": "Vriescheloo",
+  "province": "Groningen",
+  "address": "Dorpsstraat 31, 9699 PA Vriescheloo",
+  "lat": 53.08661,
+  "lng": 7.13933,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "swim",
+   "restaurant",
+   "kids",
+   "quiet",
+   "carfree",
+   "dogs"
+  ],
+  "descriptionEn": "A small, car-free and fully vegan forest camping in the far east of Groningen. The motto is roughly \"nothing has to, everything may\", and guests rate it very highly for its caring hosts.",
+  "descriptionNl": "Een kleine, autovrije en volledig veganistische boscamping in het uiterste oosten van Groningen. Het motto is ongeveer 'niets moet, alles mag', en gasten waarderen de camping zeer om de zorgzame eigenaren.",
+  "highlightsEn": [
+   "Vegan meals in high season, by reservation",
+   "Living room with books and games",
+   "Swimming pond with a SUP board",
+   "Campfire at your own pitch; no smoking"
+  ],
+  "highlightsNl": [
+   "Veganistische maaltijden in het hoogseizoen, op reservering",
+   "Huiskamer met boeken en spellen",
+   "Zwemvijver met een supboard",
+   "Kampvuur op je eigen plek; roken is niet toegestaan"
+  ],
+  "pitchesEn": "Up to 60 pitches",
+  "pitchesNl": "Maximaal 60 plaatsen",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €29",
+  "priceNl": "Ongeveer €29",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://noorderloo.nl/",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-noorderloo-genieten-in-het-groen/"
+   }
+  ]
+ },
+ {
+  "slug": "zonnehoeve",
+  "name": "Camping Zonnehoeve",
+  "town": "Oudenhoorn",
+  "province": "Zuid-Holland",
+  "address": "Tussenweg 9, 3227 CH Oudenhoorn",
+  "lat": 51.81396,
+  "lng": 4.19567,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A relaxed, easy-going camping on Voorne-Putten where lots of families come. Campfires are allowed and the trampoline is rarely empty.",
+  "descriptionNl": "Een ontspannen, gemoedelijke camping op Voorne-Putten waar veel gezinnen komen. Kampvuren zijn toegestaan en de trampoline is zelden leeg.",
+  "highlightsEn": [
+   "Campfires allowed",
+   "Playground and trampoline",
+   "Bike rental and bread service"
+  ],
+  "highlightsNl": [
+   "Kampvuren toegestaan",
+   "Speeltuin en trampoline",
+   "Fietsverhuur en broodservice"
+  ],
+  "pitchesEn": "Up to 30 pitches, campers up to 12 m",
+  "pitchesNl": "Maximaal 30 plaatsen, campers tot 12 m",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €29 per night for 2",
+  "priceNl": "Ongeveer €29 per nacht voor 2 personen",
+  "noteEn": "There is also a De Zonnehoeve in Zonnemaire, Zeeland. This one matches the name on the list exactly.",
+  "noteNl": "Er is ook een De Zonnehoeve in Zonnemaire, Zeeland. Deze komt precies overeen met de naam op de lijst.",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/91906"
+   }
+  ]
+ },
+ {
+  "slug": "het-bos-roept",
+  "name": "Het Bos Roept",
+  "town": "Slootdorp",
+  "province": "Noord-Holland",
+  "address": "Den Oeverseweg 12, 1774 NB Slootdorp",
+  "lat": 52.89852,
+  "lng": 5.01637,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "Everyone is welcome, says the camping.",
+  "ageNoteNl": "Iedereen is welkom, zegt de camping.",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "swim",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "\"The forest calls\": a nature camping tucked away in the Robbenoordbos, near the Wadden Sea and the Afsluitdijk. Friendly and simple, with a swimming pond and a covered fire pit.",
+  "descriptionNl": "Een natuurcamping verscholen in het Robbenoordbos, vlak bij de Waddenzee en de Afsluitdijk. Vriendelijk en eenvoudig, met een zwemvijver en een overdekte vuurplaats.",
+  "highlightsEn": [
+   "Swimming pond",
+   "Covered fire pit and rain shelter",
+   "Cabins, a rental tent and a tiny house",
+   "Bread, ice cream and bike rental"
+  ],
+  "highlightsNl": [
+   "Zwemvijver",
+   "Overdekte vuurplaats en schuilplek bij regen",
+   "Huisjes, een huurtent en een tiny house",
+   "Brood, ijs en fietsverhuur"
+  ],
+  "pitchesEn": "Up to 60 pitches, about 90 m² each",
+  "pitchesNl": "Maximaal 60 plaatsen van ongeveer 90 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €20",
+  "priceNl": "Ongeveer €20",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://hetbosroept.nl/",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-het-bos-roept/"
+   }
+  ]
+ },
+ {
+  "slug": "oest",
+  "name": "OEST farm & stay",
+  "town": "Ritthem",
+  "province": "Zeeland",
+  "address": "Welzingseweg 2C, 4389 VG Ritthem",
+  "lat": 51.4624,
+  "lng": 3.6277,
+  "approx": false,
+  "agePolicy": "unknown",
+  "ageNoteEn": "No age rule found. Groups are not allowed and it is quiet from 22:00 to 08:00.",
+  "ageNoteNl": "Geen leeftijdsregel gevonden. Groepen zijn niet toegestaan en het is stil van 22:00 tot 08:00 uur.",
+  "setting": "meadow",
+  "dogs": "ask",
+  "amenities": [
+   "campfire",
+   "restaurant",
+   "quiet"
+  ],
+  "descriptionEn": "A deliberately simple farm camping near the Westerschelde, on an old poplar wood that is growing into a food forest. Chickens and ducks walk around, and the on-site bakery makes sourdough.",
+  "descriptionNl": "Een bewust eenvoudige boerderijcamping bij de Westerschelde, in een oud populierenbos dat uitgroeit tot een voedselbos. Kippen en eenden lopen los rond, en de eigen bakkerij bakt zuurdesembrood.",
+  "highlightsEn": [
+   "Bakery, breakfast service and farm produce",
+   "Shared kitchen and fire pit",
+   "Compost toilets and warm showers",
+   "Yoga and workshops"
+  ],
+  "highlightsNl": [
+   "Bakkerij, ontbijtservice en producten van de boerderij",
+   "Gedeelde keuken en vuurplaats",
+   "Composttoiletten en warme douches",
+   "Yoga en workshops"
+  ],
+  "pitchesEn": "25 pitches, campers up to 5.5 m",
+  "pitchesNl": "25 plaatsen, campers tot 5,5 m",
+  "seasonEn": "1 April to 21 September",
+  "seasonNl": "1 april tot 21 september",
+  "priceEn": "About €30 per night",
+  "priceNl": "Ongeveer €30 per nacht",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.oestfarmandstay.nl/",
+  "sources": [
+   {
+    "label": "Natuurcamping.nl",
+    "url": "https://www.natuurcamping.nl/campings/oest-farmstay/"
+   },
+   {
+    "label": "park4night",
+    "url": "https://park4night.com/en/place/576869"
+   }
+  ]
+ },
+ {
+  "slug": "de-lakens",
+  "name": "De Lakens",
+  "town": "Bloemendaal aan Zee",
+  "province": "Noord-Holland",
+  "address": "Zeeweg 60, 2051 EC Bloemendaal aan Zee",
+  "lat": 52.40511,
+  "lng": 4.55277,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "Family camping, with a children's programme for ages up to 17.",
+  "ageNoteNl": "Gezinscamping, met een kinderprogramma voor kinderen tot 17 jaar.",
+  "setting": "coast",
+  "dogs": "no",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "sauna"
+  ],
+  "descriptionEn": "A big, active camping right in the dunes of Zuid-Kennemerland, a thousand steps from the beach. Relaxed surf atmosphere, with plenty going on for children.",
+  "descriptionNl": "Een grote, actieve camping midden in de duinen van Zuid-Kennemerland, op duizend stappen van het strand. Ontspannen surfsfeer, met genoeg te doen voor kinderen.",
+  "highlightsEn": [
+   "Beach a short walk away; surf lessons",
+   "Sauna, wellness bus and free gym",
+   "Restaurant, snack bar and supermarket",
+   "You may hear the Zandvoort race track"
+  ],
+  "highlightsNl": [
+   "Strand op loopafstand; surflessen",
+   "Sauna, wellnessbus en gratis fitness",
+   "Restaurant, snackbar en supermarkt",
+   "Je kunt het circuit van Zandvoort horen"
+  ],
+  "pitchesEn": "482 touring pitches of 70 to 110 m²",
+  "pitchesNl": "482 toeristische plaatsen van 70 tot 110 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "",
+  "priceNl": "",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "ANWB Camping",
+    "url": "https://www.anwbcamping.nl/campings/kennemer-duincamping-de-lakens"
+   }
+  ]
+ },
+ {
+  "slug": "de-rimboe",
+  "name": "In de Rimboe",
+  "town": "Lunteren",
+  "province": "Gelderland",
+  "address": "Boslaan 129, 6741 KG Lunteren",
+  "lat": 52.09144,
+  "lng": 5.6634,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A roomy forest camping on the edge of the Veluwe, with several fields between trees and bushes. The woods, a sandy plain and a forest pool are within walking distance.",
+  "descriptionNl": "Een ruime boscamping aan de rand van de Veluwe, met verschillende veldjes tussen bomen en struiken. Het bos, een zandvlakte en een bosbad liggen op loopafstand.",
+  "highlightsEn": [
+   "Forest swimming pool 900 m away",
+   "Koepel viewing tower nearby",
+   "Playground and bread service"
+  ],
+  "highlightsNl": [
+   "Bosbad op 900 m",
+   "Uitkijktoren de Koepel vlakbij",
+   "Speeltuin en broodservice"
+  ],
+  "pitchesEn": "About 40 touring pitches, campers up to 10 m",
+  "pitchesNl": "Ongeveer 40 toeristische plaatsen, campers tot 10 m",
+  "seasonEn": "About mid-March to late October",
+  "seasonNl": "Ongeveer half maart tot eind oktober",
+  "priceEn": "About €26 per night for 2",
+  "priceNl": "Ongeveer €26 per nacht voor 2 personen",
+  "noteEn": "Listed as \"Camping de Rimboe\".",
+  "noteNl": "Bekend als 'Camping de Rimboe'.",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/54881"
+   }
+  ]
+ },
+ {
+  "slug": "terra-incognita",
+  "name": "Terra Incognita",
+  "town": "Westerland",
+  "province": "Noord-Holland",
+  "address": "Dam 7, 1778 KV Westerland",
+  "lat": 52.89525,
+  "lng": 4.91409,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "lake",
+  "dogs": "yes",
+  "amenities": [
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A spacious field camping on the former island of Wieringen with a \"forgotten island\" feel. There are no fixed pitches: arrive, look around and choose your spot.",
+  "descriptionNl": "Een ruime veldcamping op het voormalige eiland Wieringen met het gevoel van een 'vergeten eiland'. Er zijn geen vaste plekken: kom aan, kijk rond en kies je plek.",
+  "highlightsEn": [
+   "Outdoor kitchen",
+   "Go-karts and bikes to borrow for children",
+   "Small lake next door",
+   "Powered and off-grid spots"
+  ],
+  "highlightsNl": [
+   "Buitenkeuken",
+   "Skelters en fietsen te leen voor kinderen",
+   "Meertje ernaast",
+   "Plekken met stroom en off-grid plekken"
+  ],
+  "pitchesEn": "Up to 35 pitches",
+  "pitchesNl": "Maximaal 35 plaatsen",
+  "seasonEn": "About April to September",
+  "seasonNl": "Ongeveer april tot september",
+  "priceEn": "€30, or €35 in July and August, per night for 2",
+  "priceNl": "€30, of €35 in juli en augustus, per nacht voor 2 personen",
+  "noteEn": "Official listings spell it \"Terra Incognito\".",
+  "noteNl": "Officieel gespeld als 'Terra Incognito'.",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/102585"
+   }
+  ]
+ },
+ {
+  "slug": "boven-het-maaiveld",
+  "name": "Boven het Maaiveld",
+  "town": "Hoogwoud",
+  "province": "Noord-Holland",
+  "address": "Oosterboekelweg 4, 1718 LN Hoogwoud",
+  "lat": 52.72258,
+  "lng": 4.95053,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "restaurant",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A play paradise in the West Frisian countryside. The heart is an old greenhouse with couches, a fireplace and a long table, where music and theatre evenings are held.",
+  "descriptionNl": "Een speelparadijs op het West-Friese platteland. Het hart is een oude kas met banken, een open haard en een lange tafel, waar muziek- en theateravonden worden gehouden.",
+  "highlightsEn": [
+   "Greenhouse living room with play corner",
+   "Music and theatre performances",
+   "Terrace with local delicacies",
+   "Furnished bell tents and a tiny house"
+  ],
+  "highlightsNl": [
+   "Kas als huiskamer met speelhoek",
+   "Muziek- en theatervoorstellingen",
+   "Terras met streeklekkernijen",
+   "Ingerichte belltenten en een tiny house"
+  ],
+  "pitchesEn": "50 pitches over five fields",
+  "pitchesNl": "50 plaatsen verdeeld over vijf velden",
+  "seasonEn": "About April to early October",
+  "seasonNl": "Ongeveer april tot begin oktober",
+  "priceEn": "About €26 to €33 per night for 2",
+  "priceNl": "Ongeveer €26 tot €33 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/98980"
+   },
+   {
+    "label": "Barts Boekje",
+    "url": "https://www.bartsboekje.com/en/camping-boven-t-maaiveld/"
+   }
+  ]
+ },
+ {
+  "slug": "de-klepperstee",
+  "name": "Vakantiepark De Klepperstee",
+  "town": "Ouddorp",
+  "province": "Zuid-Holland",
+  "address": "Vrijheidsweg 1c, 3253 LS Ouddorp",
+  "lat": 51.81592,
+  "lng": 3.89927,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "All ages, but under-21s are only admitted with an adult.",
+  "ageNoteNl": "Alle leeftijden, maar jongeren onder de 21 worden alleen met een volwassene toegelaten.",
+  "setting": "coast",
+  "dogs": "yes",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "sauna",
+   "dogs"
+  ],
+  "descriptionEn": "A large family holiday park opposite the dunes, about 1 km from the sea. More park than hideaway, with loads to do for children and surfers.",
+  "descriptionNl": "Een groot gezinsvakantiepark tegenover de duinen, ongeveer 1 km van zee. Meer park dan verstopplek, met heel veel te doen voor kinderen en surfers.",
+  "highlightsEn": [
+   "Natural swimming pond with barrel sauna",
+   "Indoor play area, air trampoline and animation",
+   "Windsurf and kitesurf school",
+   "Restaurant, café and snack bar"
+  ],
+  "highlightsNl": [
+   "Natuurlijke zwemvijver met barrelsauna",
+   "Binnenspeeltuin, airtrampoline en animatie",
+   "Windsurf- en kitesurfschool",
+   "Restaurant, café en snackbar"
+  ],
+  "pitchesEn": "177 touring pitches of 70 to 100 m²",
+  "pitchesNl": "177 toeristische plaatsen van 70 tot 100 m²",
+  "seasonEn": "About late March to early November",
+  "seasonNl": "Ongeveer eind maart tot begin november",
+  "priceEn": "About €32 to €83 per night for 2 (camper area)",
+  "priceNl": "Ongeveer €32 tot €83 per nacht voor 2 personen (campergedeelte)",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.klepperstee.com/",
+  "sources": [
+   {
+    "label": "ANWB Camping",
+    "url": "https://www.anwbcamping.nl/campings/recreatiepark-de-klepperstee"
+   },
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/105811"
+   }
+  ]
+ },
+ {
+  "slug": "de-vriendschap",
+  "name": "Camping de Vriendschap",
+  "town": "Putten",
+  "province": "Gelderland",
+  "address": "Hessenweg 8, 3881 NM Putten",
+  "lat": 52.23344,
+  "lng": 5.6653,
+  "approx": false,
+  "agePolicy": "adults",
+  "ageNoteEn": "For couples and solo travellers. Not suitable for children or groups; at most two adults per pitch. An exact minimum age is not published.",
+  "ageNoteNl": "Voor stellen en alleenreizenden. Niet geschikt voor kinderen of groepen; maximaal twee volwassenen per plek. Een exacte minimumleeftijd wordt niet genoemd.",
+  "setting": "forest",
+  "dogs": "no",
+  "amenities": [
+   "rentals",
+   "quiet"
+  ],
+  "descriptionEn": "A tiny, quiet retro camping beside the Speulderbos, full of flowers and colourful little houses. Personal hosts and no entertainment programme: you come here to slow down.",
+  "descriptionNl": "Een piepkleine, rustige retrocamping naast het Speulderbos, vol bloemen en kleurrijke huisjes. Persoonlijke gastheren en geen animatieprogramma: je komt hier om te onthaasten.",
+  "highlightsEn": [
+   "Next to the Speulderbos forest",
+   "Retro holiday houses, a tiny house and a pipo wagon",
+   "Minimum two nights, no arrivals on Sunday",
+   "Pitches are booked by WhatsApp"
+  ],
+  "highlightsNl": [
+   "Naast het Speulderbos",
+   "Retro vakantiehuisjes, een tiny house en een pipowagen",
+   "Minimaal twee nachten, geen aankomst op zondag",
+   "Plekken reserveer je via WhatsApp"
+  ],
+  "pitchesEn": "6 pitches: campers up to 5.40 m, caravans up to 4.50 m",
+  "pitchesNl": "6 plaatsen: campers tot 5,40 m, caravans tot 4,50 m",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "€25 per night including power and tourist tax",
+  "priceNl": "€25 per nacht inclusief stroom en toeristenbelasting",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.devriendschap.nl",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/de-vriendschap/"
+   },
+   {
+    "label": "De Vriendschap",
+    "url": "https://www.devriendschap.nl/kamperen/"
+   }
+  ]
+ },
+ {
+  "slug": "zilt-bij-zee",
+  "name": "Camping Zilt bij Zee",
+  "town": "Scharendijke",
+  "province": "Zeeland",
+  "address": "Kapelleweg 7, 4322 NE Scharendijke",
+  "lat": 51.73505,
+  "lng": 3.85535,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "coast",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A small, friendly camping by the marina of Scharendijke with a cosy atmosphere and a perfect score from its camper guests. The Grevelingenmeer and the North Sea are both close.",
+  "descriptionNl": "Een kleine, vriendelijke camping bij de jachthaven van Scharendijke met een gezellige sfeer en een perfecte score van campergasten. Het Grevelingenmeer en de Noordzee liggen allebei dichtbij.",
+  "highlightsEn": [
+   "Campfires allowed",
+   "Shop, bread service and bike rental",
+   "Playground",
+   "Marina and restaurants nearby"
+  ],
+  "highlightsNl": [
+   "Kampvuren toegestaan",
+   "Winkel, broodservice en fietsverhuur",
+   "Speeltuin",
+   "Jachthaven en restaurants vlakbij"
+  ],
+  "pitchesEn": "About 15 camper pitches, up to 8 m",
+  "pitchesNl": "Ongeveer 15 camperplaatsen, tot 8 m",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €39 per night for 2",
+  "priceNl": "Ongeveer €39 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/102880"
+   }
+  ]
+ },
+ {
+  "slug": "brouwersdam",
+  "name": "Camping Brouwersdam",
+  "town": "Ouddorp",
+  "province": "Zuid-Holland",
+  "address": "Oudelandseweg 100, 3253 LP Ouddorp",
+  "lat": 51.79016,
+  "lng": 3.87453,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "coast",
+  "dogs": "yes",
+  "amenities": [
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "Wake up beside the water at the Brouwersdam, a favourite with surfers and beach people. Mostly a camper spot, within walking and cycling distance of the beach.",
+  "descriptionNl": "Word wakker aan het water bij de Brouwersdam, geliefd bij surfers en strandliefhebbers. Vooral een camperplaats, op loop- en fietsafstand van het strand.",
+  "highlightsEn": [
+   "Beach and surf water within walking distance",
+   "Dog wash and playground",
+   "Prices go up during Concert at Sea",
+   "No campfires"
+  ],
+  "highlightsNl": [
+   "Strand en surfwater op loopafstand",
+   "Hondenwasplaats en speeltuin",
+   "Hogere prijzen tijdens Concert at Sea",
+   "Geen kampvuren"
+  ],
+  "pitchesEn": "Up to 45 pitches, mostly paved",
+  "pitchesNl": "Maximaal 45 plaatsen, grotendeels verhard",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €49 per night for 2",
+  "priceNl": "Ongeveer €49 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/44446"
+   }
+  ]
+ },
+ {
+  "slug": "oetdoor",
+  "name": "Camping Oetdoor",
+  "town": "Haarlo",
+  "province": "Gelderland",
+  "address": "Hogebrugweg 6, 7273 PB Haarlo",
+  "lat": 52.11224,
+  "lng": 6.54784,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "lake",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "sauna",
+   "hottub",
+   "dogs"
+  ],
+  "descriptionEn": "Scandinavia in the Achterhoek. Sleep in a tipi or Nordic dome, warm up in the wood-fired hot tub, and borrow a kayak, a SUP or whatever outdoor gear you forgot.",
+  "descriptionNl": "Scandinavië in de Achterhoek. Slaap in een tipi of Nordic dome, warm op in de houtgestookte hottub en leen een kajak, een sup of de outdoorspullen die je vergeten bent.",
+  "highlightsEn": [
+   "Wood-fired hot tub and sauna",
+   "Lake with a beach; kayaks and SUPs",
+   "Hygge Huus café and Finnish grill hut",
+   "Outdoor gear to borrow for free"
+  ],
+  "highlightsNl": [
+   "Houtgestookte hottub en sauna",
+   "Meer met strand; kajaks en sups",
+   "Café Hygge Huus en Finse grillhut",
+   "Outdoorspullen gratis te leen"
+  ],
+  "pitchesEn": "Up to 60 pitches plus 14 rentals",
+  "pitchesNl": "Maximaal 60 plaatsen plus 14 huuraccommodaties",
+  "seasonEn": "Open in winter too",
+  "seasonNl": "Ook in de winter open",
+  "priceEn": "",
+  "priceNl": "",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.oetdoor.nl/",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/oetdoor-scandinavie-experience-in-de-achterhoek/"
+   }
+  ]
+ },
+ {
+  "slug": "de-molenhof",
+  "name": "Camping De Molenhof",
+  "town": "Reutum",
+  "province": "Overijssel",
+  "address": "Kleijsenweg 7, 7667 RS Reutum",
+  "lat": 52.36563,
+  "lng": 6.8433,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "pool",
+   "dogs"
+  ],
+  "descriptionEn": "A full-on family camping in Twente: sixteen hectares, more than 30 playgrounds, and an entertainment team. Lively and well equipped rather than small and quiet.",
+  "descriptionNl": "Een complete gezinscamping in Twente: zestien hectare, meer dan 30 speeltuinen en een animatieteam. Levendig en van alle gemakken voorzien, in plaats van klein en rustig.",
+  "highlightsEn": [
+   "Indoor and outdoor pools with a slide",
+   "More than 30 playgrounds and PlonsPlas",
+   "Restaurant, snack bar and shop",
+   "Minigolf, volleyball and fishing"
+  ],
+  "highlightsNl": [
+   "Binnen- en buitenzwembad met glijbaan",
+   "Meer dan 30 speeltuinen en de PlonsPlas",
+   "Restaurant, snackbar en winkel",
+   "Minigolf, volleybal en vissen"
+  ],
+  "pitchesEn": "330 touring pitches",
+  "pitchesNl": "330 toeristische plaatsen",
+  "seasonEn": "19 March to 26 September",
+  "seasonNl": "19 maart tot 26 september",
+  "priceEn": "From about €25 per night for 2, much more on holidays",
+  "priceNl": "Vanaf ongeveer €25 per nacht voor 2 personen, in vakanties veel meer",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "ANWB Camping",
+    "url": "https://www.anwbcamping.nl/campings/camping-de-molenhof"
+   },
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/88100"
+   }
+  ]
+ },
+ {
+  "slug": "de-boomgaard",
+  "name": "Buitengoed de Boomgaard",
+  "town": "Bunnik",
+  "province": "Utrecht",
+  "address": "Parallelweg 9, 3981 HG Bunnik",
+  "lat": 52.06061,
+  "lng": 5.19938,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A green hidden oasis behind tall pine trees, close to the city of Utrecht. Good for combining a city trip with a petting zoo, a play pond and a quiet evening.",
+  "descriptionNl": "Een groene, verborgen oase achter hoge dennenbomen, dicht bij de stad Utrecht. Goed om een stedentrip te combineren met een kinderboerderij, een speelvijver en een rustige avond.",
+  "highlightsEn": [
+   "Close to Utrecht city",
+   "Restaurant on site",
+   "Petting zoo and play pond",
+   "Bike rental and bread service"
+  ],
+  "highlightsNl": [
+   "Dicht bij de stad Utrecht",
+   "Restaurant op het terrein",
+   "Kinderboerderij en speelvijver",
+   "Fietsverhuur en broodservice"
+  ],
+  "pitchesEn": "About 32 camper pitches",
+  "pitchesNl": "Ongeveer 32 camperplaatsen",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €29 per night for 2",
+  "priceNl": "Ongeveer €29 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.buitengoeddeboomgaard.nl",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/netherlands/utrecht/bunnik/108313/buitengoed-de-boomgaard.md"
+   }
+  ]
+ },
+ {
+  "slug": "het-goeie-leven",
+  "name": "Het Goeie Leven",
+  "town": "Eerde (Veghel)",
+  "province": "Noord-Brabant",
+  "address": "Vlagheide 8b, 5466 PZ Eerde",
+  "lat": 51.60396,
+  "lng": 5.487,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "kids",
+   "pool",
+   "dogs"
+  ],
+  "descriptionEn": "\"The good life\", Brabant style: a relaxed family camping with winding pitches along the edge of the woods and, one guest says, an Ibiza vibe. Hammocks and a bistro terrace for the parents.",
+  "descriptionNl": "Het goeie leven op z'n Brabants: een ontspannen gezinscamping met slingerende plekken langs de bosrand en, volgens een gast, een Ibiza-sfeer. Hangmatten en een bistroterras voor de ouders.",
+  "highlightsEn": [
+   "Swimming pool and pond with a beach",
+   "Bistro with terrace and hammocks",
+   "Play forest, cage football and skelters",
+   "Some motorway noise when the wind is wrong"
+  ],
+  "highlightsNl": [
+   "Zwembad en vijver met strandje",
+   "Bistro met terras en hangmatten",
+   "Speelbos, voetbalkooi en skelters",
+   "Bij verkeerde wind wat geluid van de snelweg"
+  ],
+  "pitchesEn": "Up to 70 pitches, campers up to 8 m",
+  "pitchesNl": "Maximaal 70 plaatsen, campers tot 8 m",
+  "seasonEn": "1 April to 1 October",
+  "seasonNl": "1 april tot 1 oktober",
+  "priceEn": "About €26 per night for 2",
+  "priceNl": "Ongeveer €26 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/92143"
+   },
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/het-goeie-leven/"
+   }
+  ]
+ },
+ {
+  "slug": "de-portlander",
+  "name": "Camping de Portlander",
+  "town": "Nieuw Heeten",
+  "province": "Overijssel",
+  "address": "Portlanderdijk 13, 8112 PR Nieuw Heeten",
+  "lat": 52.33134,
+  "lng": 6.33102,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A friendly countryside camping in Salland, run by helpful owners. Small-scale and family-friendly, with a little playground.",
+  "descriptionNl": "Een vriendelijke plattelandscamping in Salland, gerund door behulpzame eigenaren. Kleinschalig en kindvriendelijk, met een speeltuintje.",
+  "highlightsEn": [
+   "Welcoming owners",
+   "Playground",
+   "Discounts in low season"
+  ],
+  "highlightsNl": [
+   "Gastvrije eigenaren",
+   "Speeltuin",
+   "Korting in het laagseizoen"
+  ],
+  "pitchesEn": "Up to 40 pitches, campers up to 7 m",
+  "pitchesNl": "Maximaal 40 plaatsen, campers tot 7 m",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €24 per night for 2",
+  "priceNl": "Ongeveer €24 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/73771"
+   }
+  ]
+ },
+ {
+  "slug": "zuiderkrib",
+  "name": "Zuiderkrib",
+  "town": "Kraggenburg",
+  "province": "Flevoland",
+  "address": "Zwartemeerweg 62, 8317 PD Kraggenburg",
+  "lat": 52.64926,
+  "lng": 5.96121,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "ask",
+  "amenities": [
+   "campfire",
+   "restaurant",
+   "rentals",
+   "kids",
+   "quiet"
+  ],
+  "descriptionEn": "Camping on a former polder farm with a vineyard and a picking garden. Calm, with wide views, a hot outdoor shower and a wood stove on the terrace.",
+  "descriptionNl": "Kamperen op een voormalige polderboerderij met een wijngaard en een pluktuin. Rustig, met weids uitzicht, een warme buitendouche en een houtkachel op het terras.",
+  "highlightsEn": [
+   "Flower-picking garden and picnic baskets",
+   "Hot outdoor shower and fire pit",
+   "Tiny house on the dike and barn lodges",
+   "Swings, pedal tractor and a pony"
+  ],
+  "highlightsNl": [
+   "Bloemenpluktuin en picknickmanden",
+   "Warme buitendouche en vuurplaats",
+   "Tiny house op de dijk en schuurlodges",
+   "Schommels, traptractor en een pony"
+  ],
+  "pitchesEn": "8 camper pitches, up to 5 nights; closed in wet weather",
+  "pitchesNl": "8 camperplaatsen, maximaal 5 nachten; gesloten bij nat weer",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €30 to €37 per night for 2",
+  "priceNl": "Ongeveer €30 tot €37 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.zuiderkrib.nl",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/nl/md/103501"
+   },
+   {
+    "label": "Visit Flevoland",
+    "url": "https://www.visitflevoland.nl/en/locaties/1677927092/farm-de-zuiderkrib"
+   }
+  ]
+ },
+ {
+  "slug": "de-klompen",
+  "name": "Minicamping De Klompen",
+  "town": "Nijhuizum",
+  "province": "Friesland",
+  "address": "Nummer 19, 8775 XD Nijhuizum",
+  "lat": 52.99258,
+  "lng": 5.49467,
+  "approx": false,
+  "agePolicy": "unknown",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "ask",
+  "amenities": [
+   "quiet"
+  ],
+  "descriptionEn": "A quiet mini-camping behind a farm near Workum, with meadow birds, wide Frisian views and open water with a jetty 300 metres away.",
+  "descriptionNl": "Een rustige minicamping achter een boerderij bij Workum, met weidevogels, weids Fries uitzicht en open water met een steiger op 300 meter.",
+  "highlightsEn": [
+   "Open water with a jetty 300 m away",
+   "Spacious pitches with power",
+   "Heated showers and toilets"
+  ],
+  "highlightsNl": [
+   "Open water met steiger op 300 m",
+   "Ruime plaatsen met stroom",
+   "Verwarmde douches en toiletten"
+  ],
+  "pitchesEn": "25 pitches",
+  "pitchesNl": "25 plaatsen",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "",
+  "priceNl": "",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.minicampingdeklompen.nl",
+  "sources": [
+   {
+    "label": "Waterland van Friesland",
+    "url": "https://www.waterlandvanfriesland.nl/en/locations/1579964016/minicamping-met-25-plekken"
+   }
+  ]
+ },
+ {
+  "slug": "de-houtwal",
+  "name": "Minicamping De Houtwal",
+  "town": "Paasloo",
+  "province": "Overijssel",
+  "address": "Oosterpaasloërweg 2, 8378 JC Paasloo",
+  "lat": 52.81791,
+  "lng": 6.0149,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "restaurant",
+   "rentals",
+   "kids",
+   "hottub",
+   "dogs"
+  ],
+  "descriptionEn": "Small, colourful and cheerful, with the mood of a tiny festival. Right beside the Weerribben-Wieden wetlands, and home to a group of alpacas you can feed.",
+  "descriptionNl": "Klein, kleurrijk en vrolijk, met de sfeer van een minifestival. Direct naast het waterrijke Weerribben-Wieden, en met een groepje alpaca's dat je mag voeren.",
+  "highlightsEn": [
+   "Alpacas to feed",
+   "Outdoor kitchen with pizza oven",
+   "Wood-fired hot tub",
+   "Safari, tipi and dome tents; coffee cart on Saturdays"
+  ],
+  "highlightsNl": [
+   "Alpaca's om te voeren",
+   "Buitenkeuken met pizzaoven",
+   "Houtgestookte hottub",
+   "Safari-, tipi- en dometenten; op zaterdag een koffiekar"
+  ],
+  "pitchesEn": "11 spacious pitches plus 9 rental tents",
+  "pitchesNl": "11 ruime plaatsen plus 9 huurtenten",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €29",
+  "priceNl": "Ongeveer €29",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.dehoutwal.nl/index.html",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-de-houtwal/"
+   }
+  ]
+ },
+ {
+  "slug": "de-blauwe-haan",
+  "name": "De Blauwe Haan",
+  "town": "Uffelte",
+  "province": "Drenthe",
+  "address": "Weg achter de Es 11, 7975 PZ Uffelte",
+  "lat": 52.80444,
+  "lng": 6.2738,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "Family camping; the play areas suit children up to about 10 best.",
+  "ageNoteNl": "Gezinscamping; de speelplekken zijn het meest geschikt voor kinderen tot ongeveer 10 jaar.",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "restaurant",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "An informal forest camping with a slightly French feel. Small, loosely laid-out fields between flowers and trees give a lot of privacy, and the living room serves apple pie.",
+  "descriptionNl": "Een informele boscamping met een licht Franse sfeer. Kleine, speels aangelegde veldjes tussen bloemen en bomen geven veel privacy, en in de huiskamer is er appeltaart.",
+  "highlightsEn": [
+   "Living room with coffee and apple pie",
+   "Food trucks on some evenings",
+   "Play island and trampolines",
+   "Pizza oven and bikes to rent"
+  ],
+  "highlightsNl": [
+   "Huiskamer met koffie en appeltaart",
+   "Op sommige avonden foodtrucks",
+   "Speeleiland en trampolines",
+   "Pizzaoven en fietsen te huur"
+  ],
+  "pitchesEn": "60 to 100 pitches, about 110 m² each",
+  "pitchesNl": "60 tot 100 plaatsen van ongeveer 110 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €30",
+  "priceNl": "Ongeveer €30",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.blauwehaan.nl",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/natuurcamping-de-blauwe-haan/"
+   }
+  ]
+ },
+ {
+  "slug": "vrijhaven",
+  "name": "Camping Vrijhaven",
+  "town": "Heeg",
+  "province": "Friesland",
+  "address": "De Burd 25A, 8621 JX Heeg",
+  "lat": 52.9672,
+  "lng": 5.59453,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "lake",
+  "dogs": "yes",
+  "amenities": [
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A rural camping on the water at Heeg, in the Frisian lakes. The waterside pitches are the draw. Guest reviews are mixed, with some complaints about upkeep, so read recent ones first.",
+  "descriptionNl": "Een landelijke camping aan het water bij Heeg, in het Friese merengebied. De plekken aan het water zijn de trekker. De beoordelingen van gasten zijn wisselend, met wat klachten over het onderhoud, dus lees eerst recente reviews.",
+  "highlightsEn": [
+   "Waterside pitches on the Frisian lakes",
+   "Shop and playground",
+   "Mixed reviews: 2.7 out of 5 on Campercontact"
+  ],
+  "highlightsNl": [
+   "Plekken aan het water in het Friese merengebied",
+   "Winkel en speeltuin",
+   "Wisselende beoordelingen: 2,7 van de 5 op Campercontact"
+  ],
+  "pitchesEn": "About 150 touring pitches",
+  "pitchesNl": "Ongeveer 150 toeristische plaatsen",
+  "seasonEn": "About April to September",
+  "seasonNl": "Ongeveer april tot september",
+  "priceEn": "About €46 per night for 2",
+  "priceNl": "Ongeveer €46 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://campingvrijhaven.nl/",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/15574"
+   }
+  ]
+ },
+ {
+  "slug": "energy-up",
+  "name": "Landgoed Energy Up",
+  "town": "Zeewolde",
+  "province": "Flevoland",
+  "address": "Wielseweg 9, 3896 MB Zeewolde",
+  "lat": 52.25998,
+  "lng": 5.43686,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "rentals",
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A camping and retreat estate in the Hulkesteinse Bos. Peaceful and secluded, with yoga, ice baths and ceremonies for those who want them, and barely any phone signal.",
+  "descriptionNl": "Een camping en retreatlandgoed in het Hulkesteinse Bos. Rustig en afgelegen, met yoga, ijsbaden en ceremonies voor wie dat wil, en nauwelijks telefoonbereik.",
+  "highlightsEn": [
+   "Yoga, sports classes and ice baths",
+   "Yurts, tipis and eco shells",
+   "Campfires allowed",
+   "No wifi"
+  ],
+  "highlightsNl": [
+   "Yoga, sportlessen en ijsbaden",
+   "Yurts, tipi's en eco-shells",
+   "Kampvuren toegestaan",
+   "Geen wifi"
+  ],
+  "pitchesEn": "Up to 60 pitches, campers up to 6 m",
+  "pitchesNl": "Maximaal 60 plaatsen, campers tot 6 m",
+  "seasonEn": "About April to September",
+  "seasonNl": "Ongeveer april tot september",
+  "priceEn": "About €56 per night for 2",
+  "priceNl": "Ongeveer €56 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://landgoed-energy-up.nl/camping/",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/21"
+   },
+   {
+    "label": "Visit Flevoland",
+    "url": "https://www.visitflevoland.nl/en/locaties/3432034339/estate-energy-up"
+   }
+  ]
+ },
+ {
+  "slug": "bij-ons",
+  "name": "Bij Ons",
+  "town": "Groesbeek",
+  "province": "Gelderland",
+  "address": "Cranenburgsestraat 178, 6562 LV Groesbeek",
+  "lat": 51.76216,
+  "lng": 5.9385,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A sociable family camping in the hills by the Groesbeek stream. Friday is pizza party, the holidays bring a grill party, and the fire pit is for everyone.",
+  "descriptionNl": "Een gezellige gezinscamping in de heuvels bij de Groesbeek. Vrijdag is het pizzafeest, in de vakanties is er een grillfeest, en de vuurplaats is voor iedereen.",
+  "highlightsEn": [
+   "Friday pizza party and holiday grill party",
+   "Play pond and a VW T1 climbing frame",
+   "Domes, tipis, tiny houses and safari tents",
+   "Stubli lounge with games"
+  ],
+  "highlightsNl": [
+   "Pizzafeest op vrijdag en grillfeest in de vakanties",
+   "Speelvijver en een klimtoestel in de vorm van een VW T1",
+   "Domes, tipi's, tiny houses en safaritenten",
+   "Stubli-lounge met spellen"
+  ],
+  "pitchesEn": "About 40 pitches of 100 m²",
+  "pitchesNl": "Ongeveer 40 plaatsen van 100 m²",
+  "seasonEn": "Closed until 15 April 2027",
+  "seasonNl": "Gesloten tot 15 april 2027",
+  "priceEn": "About €25",
+  "priceNl": "Ongeveer €25",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://bijonsingroesbeek.nl",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-bij-ons/"
+   }
+  ]
+ },
+ {
+  "slug": "huttopia-de-roos",
+  "name": "Huttopia De Roos",
+  "town": "Beerze",
+  "province": "Overijssel",
+  "address": "Beerzerweg 10, 7736 PJ Beerze",
+  "lat": 52.51059,
+  "lng": 6.5156,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "lake",
+  "dogs": "yes",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A peaceful nature camping along the river Vecht, with sandy dunes, hills and old trees. Large but spacious, so you can choose between shade and a spot by the water.",
+  "descriptionNl": "Een rustige natuurcamping langs de Vecht, met zandduinen, heuvels en oude bomen. Groot maar ruim opgezet, zodat je kunt kiezen tussen schaduw en een plek aan het water.",
+  "highlightsEn": [
+   "Swimming and fishing in the Vecht",
+   "River dunes to play in",
+   "Food truck and playground"
+  ],
+  "highlightsNl": [
+   "Zwemmen en vissen in de Vecht",
+   "Rivierduinen om in te spelen",
+   "Foodtruck en speeltuin"
+  ],
+  "pitchesEn": "Up to 270 pitches, campers up to 8 m",
+  "pitchesNl": "Maximaal 270 plaatsen, campers tot 8 m",
+  "seasonEn": "About April to late October",
+  "seasonNl": "Ongeveer april tot eind oktober",
+  "priceEn": "From about €28 per night for 2",
+  "priceNl": "Vanaf ongeveer €28 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://europe.huttopia.com/nl/site/de-roos/",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/78956"
+   }
+  ]
+ },
+ {
+  "slug": "klein-schoor",
+  "name": "Klein Schoor",
+  "town": "Nederweert",
+  "province": "Limburg",
+  "address": "Schoordijk 5, 6031 SJ Nederweert",
+  "lat": 51.2606,
+  "lng": 5.77298,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "swim",
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A small eco nature camping in the green of central Limburg. Quiet and relaxed, with friendly owners, a swimming pond and room for a campfire.",
+  "descriptionNl": "Een kleine eco-natuurcamping in het groen van Midden-Limburg. Rustig en ontspannen, met vriendelijke eigenaren, een zwemvijver en ruimte voor een kampvuur.",
+  "highlightsEn": [
+   "Swimming pond and playground",
+   "Campfires allowed",
+   "Bike rental",
+   "One guest mentioned road noise"
+  ],
+  "highlightsNl": [
+   "Zwemvijver en speeltuin",
+   "Kampvuren toegestaan",
+   "Fietsverhuur",
+   "Eén gast noemde verkeersgeluid"
+  ],
+  "pitchesEn": "Up to 15 pitches, campers up to 6 m",
+  "pitchesNl": "Maximaal 15 plaatsen, campers tot 6 m",
+  "seasonEn": "About April to late October",
+  "seasonNl": "Ongeveer april tot eind oktober",
+  "priceEn": "About €32 per night for 2",
+  "priceNl": "Ongeveer €32 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/78266"
+   }
+  ]
+ },
+ {
+  "slug": "nessst",
+  "name": "Nessst",
+  "town": "Doetinchem",
+  "province": "Gelderland",
+  "address": "Boeninksteeg 16, 7009 ZC Doetinchem",
+  "lat": 51.98911,
+  "lng": 6.31446,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "unknown",
+  "amenities": [
+   "rentals",
+   "kids",
+   "quiet"
+  ],
+  "descriptionEn": "A hidden minicamping that you reach through two gates. Small, sustainable and calm: birdsong instead of music, and guests give it 4.8 out of 5.",
+  "descriptionNl": "Een verborgen minicamping die je via twee hekken bereikt. Klein, duurzaam en rustig: vogelgezang in plaats van muziek, en gasten geven een 4,8 van de 5.",
+  "highlightsEn": [
+   "Safari tents, a tiny house and a log cabin",
+   "Playground",
+   "No weddings or big parties"
+  ],
+  "highlightsNl": [
+   "Safaritenten, een tiny house en een blokhut",
+   "Speeltuin",
+   "Geen bruiloften of grote feesten"
+  ],
+  "pitchesEn": "13 pitches of about 10 by 10 m",
+  "pitchesNl": "13 plaatsen van ongeveer 10 bij 10 m",
+  "seasonEn": "25 March to 27 September 2027",
+  "seasonNl": "25 maart tot 27 september 2027",
+  "priceEn": "€25 to €30 per night for 2, power €4 extra (2027)",
+  "priceNl": "€25 tot €30 per nacht voor 2 personen, stroom €4 extra (2027)",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.nessst.nl/camping/prijzen/",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/nl/nederland/gelderland/doetinchem/105350/minicamping-nessst"
+   },
+   {
+    "label": "Nessst",
+    "url": "https://www.nessst.nl/camping/prijzen/"
+   }
+  ]
+ },
+ {
+  "slug": "de-helleborus",
+  "name": "Camping De Helleborus",
+  "town": "Groningen",
+  "province": "Groningen",
+  "address": "Engelberterweg 96, 9723 EP Groningen",
+  "lat": 53.20337,
+  "lng": 6.65517,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "no",
+  "amenities": [
+   "campfire",
+   "restaurant",
+   "rentals",
+   "kids",
+   "hottub"
+  ],
+  "descriptionEn": "A quirky eco farmstay in its own little forest on the edge of Groningen city. Colourful yurts, retro caravans, mosaic showers and cats, with music around the campfire.",
+  "descriptionNl": "Een eigenzinnig eco-boerderijverblijf in een eigen bosje aan de rand van de stad Groningen. Kleurrijke yurts, retrocaravans, mozaïekdouches en katten, met muziek rond het kampvuur.",
+  "highlightsEn": [
+   "Wood-fired hot tub",
+   "Shared campfire and camping kitchen",
+   "Breakfast, dinner and yoga",
+   "Mainly a place to rent a tent, yurt or caravan"
+  ],
+  "highlightsNl": [
+   "Houtgestookte hottub",
+   "Gezamenlijk kampvuur en kampeerkeuken",
+   "Ontbijt, diner en yoga",
+   "Vooral een plek om een tent, yurt of caravan te huren"
+  ],
+  "pitchesEn": "11 to 25 places, mostly rentals",
+  "pitchesNl": "11 tot 25 plekken, vooral verhuur",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "",
+  "priceNl": "",
+  "noteEn": "I found no pitches listed for your own tent. Check with the camping.",
+  "noteNl": "Er zijn geen plekken voor je eigen tent gevonden. Vraag het na bij de camping.",
+  "website": "https://www.dehelleborus.nl",
+  "sources": [
+   {
+    "label": "Visit Groningen",
+    "url": "https://www.visitgroningen.nl/en/locations/421536215/camping-de-helleborus"
+   },
+   {
+    "label": "Pitchup",
+    "url": "https://pitchup.com/en-ca/campsites/netherlands/north-netherlands/groningen/groningen/camping-de-helleborus"
+   }
+  ]
+ },
+ {
+  "slug": "hof-van-moeder-aarde",
+  "name": "Hof van Moeder Aarde",
+  "town": "Neede",
+  "province": "Gelderland",
+  "address": "Bliksteeg 1, 7161 PG Neede",
+  "lat": 52.14082,
+  "lng": 6.57588,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "rentals",
+   "kids",
+   "pool",
+   "dogs"
+  ],
+  "descriptionEn": "A small, green and \"co-creative\" camping around a farmhouse from 1852. Homely and sociable, with shared activities during the school holidays.",
+  "descriptionNl": "Een kleine, groene en 'co-creatieve' camping rond een boerderij uit 1852. Huiselijk en gezellig, met gezamenlijke activiteiten in de schoolvakanties.",
+  "highlightsEn": [
+   "Heated outdoor pool, May to early September",
+   "Yurts to rent and a group farmhouse",
+   "Playground and covered area"
+  ],
+  "highlightsNl": [
+   "Verwarmd buitenzwembad, mei tot begin september",
+   "Yurts te huur en een groepsboerderij",
+   "Speeltuin en overdekte ruimte"
+  ],
+  "pitchesEn": "About 30 pitches on two fields",
+  "pitchesNl": "Ongeveer 30 plaatsen op twee velden",
+  "seasonEn": "1 April to 30 September",
+  "seasonNl": "1 april tot 30 september",
+  "priceEn": "",
+  "priceNl": "",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://hofvanmoederaarde.nl",
+  "sources": [
+   {
+    "label": "DagjeWeg.NL",
+    "url": "https://www.dagjeweg.nl/tip/5624/Hof-van-Moeder-Aarde"
+   },
+   {
+    "label": "JetCamp",
+    "url": "https://www.jetcamp.com/en-us/netherlands/camping-hof-van-moeder-aarde/"
+   }
+  ]
+ },
+ {
+  "slug": "ottermeer",
+  "name": "Landgoed Ottermeer",
+  "town": "Wouwse Plantage",
+  "province": "Noord-Brabant",
+  "address": "Ottermeerweg 2, 4725 PZ Wouwse Plantage",
+  "lat": 51.46883,
+  "lng": 4.44023,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "lake",
+  "dogs": "yes",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "sauna",
+   "dogs"
+  ],
+  "descriptionEn": "A natural family camping between forest and heath near Roosendaal, where you learn something along the way: archery, bread baking, wood carving or yoga.",
+  "descriptionNl": "Een natuurlijke gezinscamping tussen bos en hei bij Roosendaal, waar je en passant iets leert: boogschieten, brood bakken, houtsnijden of yoga.",
+  "highlightsEn": [
+   "Pond with sandy beach, kayaks and a sauna",
+   "Archery, riding and craft workshops",
+   "Bistro and shop with regional products",
+   "Only open in school holidays and long weekends"
+  ],
+  "highlightsNl": [
+   "Vijver met zandstrand, kajaks en een sauna",
+   "Boogschieten, paardrijden en ambachtelijke workshops",
+   "Bistro en winkel met streekproducten",
+   "Alleen open in schoolvakanties en lange weekenden"
+  ],
+  "pitchesEn": "Up to 60 pitches plus a tent field",
+  "pitchesNl": "Maximaal 60 plaatsen plus een tentenveld",
+  "seasonEn": "May holiday, Ascension, Pentecost and summer holidays",
+  "seasonNl": "Meivakantie, Hemelvaart, Pinksteren en zomervakantie",
+  "priceEn": "About €58",
+  "priceNl": "Ongeveer €58",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://landgoedottermeer.nl",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/landgoed-ottermeer/"
+   }
+  ]
+ },
+ {
+  "slug": "stadscamping-deventer",
+  "name": "Stadscamping Deventer",
+  "town": "Deventer",
+  "province": "Overijssel",
+  "address": "Worp 12, 7419 AD Deventer",
+  "lat": 52.2501,
+  "lng": 6.15038,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "city",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A laid-back city camping with a slightly hippie feel, across the IJssel from Deventer. You look out over the river at the skyline, and a little ferry takes you to the old town.",
+  "descriptionNl": "Een relaxte stadscamping met een licht hippiegevoel, aan de overkant van de IJssel bij Deventer. Je kijkt over de rivier naar de skyline, en een pontje brengt je naar de oude stad.",
+  "highlightsEn": [
+   "Ferry to the old centre",
+   "River and city views",
+   "Campfires allowed; playground"
+  ],
+  "highlightsNl": [
+   "Pontje naar het oude centrum",
+   "Uitzicht op de rivier en de stad",
+   "Kampvuren toegestaan; speeltuin"
+  ],
+  "pitchesEn": "Up to 60 pitches, campers up to 7 m",
+  "pitchesNl": "Maximaal 60 plaatsen, campers tot 7 m",
+  "seasonEn": "About April to 1 November",
+  "seasonNl": "Ongeveer april tot 1 november",
+  "priceEn": "About €26 per night for 2",
+  "priceNl": "Ongeveer €26 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://stadscamping.eu",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/47640"
+   }
+  ]
+ },
+ {
+  "slug": "jena",
+  "name": "Camping Jena",
+  "town": "Hummelo",
+  "province": "Gelderland",
+  "address": "Rozegaarderweg 7, 6999 DW Hummelo",
+  "lat": 51.99339,
+  "lng": 6.25688,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A friendly camping with character on the Enghuizen estate in the Achterhoek. Very large pitches, a cosy restaurant, and a lot for young children.",
+  "descriptionNl": "Een vriendelijke camping met karakter op landgoed Enghuizen in de Achterhoek. Zeer grote plaatsen, een gezellig restaurant en veel te doen voor jonge kinderen.",
+  "highlightsEn": [
+   "Cosy restaurant and small shop",
+   "Water playground, bouncy cushions and skelters",
+   "Hiker huts, pods and a bell tent",
+   "Bike rental"
+  ],
+  "highlightsNl": [
+   "Gezellig restaurant en kleine winkel",
+   "Waterspeelplaats, springkussens en skelters",
+   "Trekkershutten, pods en een belltent",
+   "Fietsverhuur"
+  ],
+  "pitchesEn": "100 to 150 pitches, about 200 m² each",
+  "pitchesNl": "100 tot 150 plaatsen van ongeveer 200 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €25",
+  "priceNl": "Ongeveer €25",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-jena-2/"
+   }
+  ]
+ },
+ {
+  "slug": "voscheheugte",
+  "name": "Voscheheugte",
+  "town": "Mantinge",
+  "province": "Drenthe",
+  "address": "Mantingerdijk 8, 9436 PN Mantinge",
+  "lat": 52.79492,
+  "lng": 6.62929,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A quiet, informal nature camping beside the Mantingerveld, a good area for heath walks. The ground can be wet late in the season.",
+  "descriptionNl": "Een rustige, informele natuurcamping naast het Mantingerveld, een mooi gebied voor heidewandelingen. Laat in het seizoen kan de grond nat zijn.",
+  "highlightsEn": [
+   "Next to the Mantingerveld nature reserve",
+   "Playground",
+   "Stays of up to 7 days",
+   "Nature camping card needed, sold on site"
+  ],
+  "highlightsNl": [
+   "Naast natuurgebied het Mantingerveld",
+   "Speeltuin",
+   "Verblijf maximaal 7 dagen",
+   "Natuurkampeerkaart nodig, ter plekke te koop"
+  ],
+  "pitchesEn": "Up to 40 pitches, campers up to 6 m",
+  "pitchesNl": "Maximaal 40 plaatsen, campers tot 6 m",
+  "seasonEn": "Open all year in 2026",
+  "seasonNl": "In 2026 het hele jaar open",
+  "priceEn": "About €28 per night for 2",
+  "priceNl": "Ongeveer €28 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/30235"
+   }
+  ]
+ },
+ {
+  "slug": "de-grutto",
+  "name": "Natuurkampeerterrein De Grutto",
+  "town": "Schipluiden",
+  "province": "Zuid-Holland",
+  "address": "Abtswoude 27a, 2636 EE Schipluiden",
+  "lat": 51.96723,
+  "lng": 4.372,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A secluded nature camping of Nivon on an old farmyard, between fruit trees and hedges with a view over the polder. Delft and The Hague are a short bike ride away.",
+  "descriptionNl": "Een beschutte natuurcamping van het Nivon op een oud boerenerf, tussen fruitbomen en hagen met uitzicht over de polder. Delft en Den Haag liggen op een kort stukje fietsen.",
+  "highlightsEn": [
+   "Cycle to Delft and The Hague",
+   "Veranda over the meadow",
+   "Skelters, climbing frame and table tennis",
+   "You hear a train or plane now and then"
+  ],
+  "highlightsNl": [
+   "Fietsen naar Delft en Den Haag",
+   "Veranda met uitzicht over het weiland",
+   "Skelters, klimrek en tafeltennis",
+   "Af en toe hoor je een trein of vliegtuig"
+  ],
+  "pitchesEn": "24 pitches, caravans up to 5 m",
+  "pitchesNl": "24 plaatsen, caravans tot 5 m",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "",
+  "priceNl": "",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://degrutto.nivon.nl/",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/de-grutto/"
+   }
+  ]
+ },
+ {
+  "slug": "t-skonste-plekske",
+  "name": "Minicamping 't Skônste Plekske",
+  "town": "Schijndel",
+  "province": "Noord-Brabant",
+  "address": "Langstraat 34, 5481 VP Schijndel",
+  "lat": 51.60451,
+  "lng": 5.43103,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "\"The nicest spot\" in Brabant dialect. A spotless minicamping with a warm welcome and a field of goats and donkeys, rated 4.6 out of 5 by 130 camper guests.",
+  "descriptionNl": "'Het mooiste plekje' in het Brabants. Een brandschone minicamping met een warm welkom en een weitje met geiten en ezels, door 130 campergasten beoordeeld met een 4,6 van de 5.",
+  "highlightsEn": [
+   "Goats and donkeys",
+   "Showers, power and wifi included",
+   "Playground and bike charging"
+  ],
+  "highlightsNl": [
+   "Geiten en ezels",
+   "Douches, stroom en wifi inbegrepen",
+   "Speeltuin en oplaadpunt voor fietsen"
+  ],
+  "pitchesEn": "Up to 20 pitches",
+  "pitchesNl": "Maximaal 20 plaatsen",
+  "seasonEn": "About mid-March to end of October",
+  "seasonNl": "Ongeveer half maart tot eind oktober",
+  "priceEn": "About €32 per night for 2",
+  "priceNl": "Ongeveer €32 per nacht voor 2 personen",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/77900"
+   }
+  ]
+ },
+ {
+  "slug": "hof-van-wezel",
+  "name": "Recreatielanderij De Hof van Wezel",
+  "town": "Beuningen",
+  "province": "Gelderland",
+  "address": "Ficarystraat 11, 6641 KP Beuningen",
+  "lat": 51.84124,
+  "lng": 5.72714,
+  "approx": false,
+  "agePolicy": "unknown",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A nature-minded camping run as a social enterprise near Nijmegen. No stars or flags, but trees that were allowed to stay, its own green energy, and prices kept low on purpose.",
+  "descriptionNl": "Een natuurgerichte camping die als sociale onderneming wordt gerund, bij Nijmegen. Geen sterren of vlaggen, maar bomen die mochten blijven staan, eigen groene energie en bewust lage prijzen.",
+  "highlightsEn": [
+   "Biodiversity comes first",
+   "Social enterprise with accessible prices",
+   "One dog per guest at most"
+  ],
+  "highlightsNl": [
+   "Biodiversiteit staat voorop",
+   "Sociale onderneming met toegankelijke prijzen",
+   "Maximaal één hond per gast"
+  ],
+  "pitchesEn": "Tents, caravans and campers",
+  "pitchesNl": "Tenten, caravans en campers",
+  "seasonEn": "About mid-April to end of October",
+  "seasonNl": "Ongeveer half april tot eind oktober",
+  "priceEn": "",
+  "priceNl": "",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://hofvanwezel.nl/",
+  "sources": [
+   {
+    "label": "De Beuningen Gids",
+    "url": "https://debeuningengids.nl/recreatielanderij-de-hof-van-wezel-/"
+   },
+   {
+    "label": "JetCamp",
+    "url": "https://www.jetcamp.com/en/netherlands/recreatiepark-de-hof-van-wezel/"
+   }
+  ]
+ },
+ {
+  "slug": "luna",
+  "name": "Camping Luna",
+  "town": "Kropswolde",
+  "province": "Groningen",
+  "address": "Woldweg 78A, 9606 PG Kropswolde",
+  "lat": 53.15325,
+  "lng": 6.72237,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "lake",
+  "dogs": "yes",
+  "amenities": [
+   "restaurant",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A charming, creative camping near the Zuidlaardermeer, on the edge of a nature reserve. Music, art and an interactive garden, with storks and Highland cattle for neighbours.",
+  "descriptionNl": "Een charmante, creatieve camping bij het Zuidlaardermeer, aan de rand van een natuurgebied. Muziek, kunst en een interactieve tuin, met ooievaars en Schotse hooglanders als buren.",
+  "highlightsEn": [
+   "Orangerie greenhouse with kitchen and wood stove",
+   "Food forest, vegetable garden and lunches",
+   "No booking needed: pick your own spot"
+  ],
+  "highlightsNl": [
+   "Orangerie met keuken en houtkachel",
+   "Voedselbos, moestuin en lunches",
+   "Reserveren hoeft niet: kies je eigen plek"
+  ],
+  "pitchesEn": "About 25 pitches",
+  "pitchesNl": "Ongeveer 25 plaatsen",
+  "seasonEn": "All year (water is off in winter)",
+  "seasonNl": "Het hele jaar (in de winter is het water afgesloten)",
+  "priceEn": "About €28 per night for 2",
+  "priceNl": "Ongeveer €28 per nacht voor 2 personen",
+  "noteEn": "Full name: Camping Luna de Rolke.",
+  "noteNl": "Volledige naam: Camping Luna de Rolke.",
+  "website": "",
+  "sources": [
+   {
+    "label": "Visit Groningen",
+    "url": "https://www.visitgroningen.nl/en/locations/236884699/camping-luna"
+   },
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/21095"
+   }
+  ]
+ },
+ {
+  "slug": "modern-hippy",
+  "name": "Modern Hippy Campsite",
+  "town": "Toldijk",
+  "province": "Gelderland",
+  "address": "Kruisbrinkseweg 7, 7227 DA Toldijk",
+  "lat": 52.05447,
+  "lng": 6.21513,
+  "approx": false,
+  "agePolicy": "unknown",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "\"Nature's social hub\": ten roomy pitches in an old orchard on a family farm. No fences and no needless rules, built on trust, with a fire spot at every pitch.",
+  "descriptionNl": "'Nature's social hub': tien ruime plekken in een oude boomgaard op een familieboerderij. Geen hekken en geen onnodige regels, gebaseerd op vertrouwen, met een vuurplaats bij elke plek.",
+  "highlightsEn": [
+   "Own fire spot and picnic table",
+   "Farm shop next door",
+   "Duo pitches for friends",
+   "SUP boards to rent"
+  ],
+  "highlightsNl": [
+   "Eigen vuurplaats en picknicktafel",
+   "Boerderijwinkel ernaast",
+   "Duoplekken voor vrienden",
+   "Supboards te huur"
+  ],
+  "pitchesEn": "10 pitches in an orchard of a hectare",
+  "pitchesNl": "10 plaatsen in een boomgaard van een hectare",
+  "seasonEn": "Open all year",
+  "seasonNl": "Het hele jaar open",
+  "priceEn": "€15 to €20 per night, duo pitch €30 to €40",
+  "priceNl": "€15 tot €20 per nacht, duoplek €30 tot €40",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://modernhippycampsite.com/",
+  "sources": [
+   {
+    "label": "Campercontact",
+    "url": "https://www.campercontact.com/en/md/168118"
+   },
+   {
+    "label": "park4night",
+    "url": "https://park4night.com/en/place/530481"
+   }
+  ]
+ },
+ {
+  "slug": "leijland",
+  "name": "Minicamping Leijland",
+  "town": "Vorstenbosch",
+  "province": "Noord-Brabant",
+  "address": "Scheiweg 7a, 5476 VV Vorstenbosch",
+  "lat": 51.65102,
+  "lng": 5.56861,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "All ages, though the camping says it is less suitable for teenagers.",
+  "ageNoteNl": "Alle leeftijden, al zegt de camping dat het minder geschikt is voor tieners.",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "Playful and informal, with a French touch. Seniors, families and young couples stand side by side, and once a week the wood-fired pizza oven is lit.",
+  "descriptionNl": "Speels en informeel, met een Frans tintje. Senioren, gezinnen en jonge stellen staan naast elkaar, en één keer per week gaat de houtgestookte pizzaoven aan.",
+  "highlightsEn": [
+   "Weekly pizza from the wood oven",
+   "Lego tent, water play and trampoline",
+   "Restaurant and small shop",
+   "Bell tent, field hut and shepherd's hut"
+  ],
+  "highlightsNl": [
+   "Wekelijks pizza uit de houtoven",
+   "Legotent, waterspel en trampoline",
+   "Restaurant en kleine winkel",
+   "Belltent, veldhut en herdershut"
+  ],
+  "pitchesEn": "Up to 60 pitches, about 100 m² each",
+  "pitchesNl": "Maximaal 60 plaatsen van ongeveer 100 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €23",
+  "priceNl": "Ongeveer €23",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://www.leijland.nl/camping/",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/bijroozen-op-leijland/"
+   }
+  ]
+ },
+ {
+  "slug": "wildemansheerd",
+  "name": "Natuurkampeerterrein Wildemansheerd",
+  "town": "Schildwolde",
+  "province": "Groningen",
+  "address": "Uiterburenweg 6, 9626 TJ Schildwolde",
+  "lat": 53.2499,
+  "lng": 6.80991,
+  "approx": false,
+  "agePolicy": "unknown",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "ask",
+  "amenities": [
+   "rentals",
+   "quiet"
+  ],
+  "descriptionEn": "A quiet nature camping with an orchard and a flowering meadow, close to the 't Roegwold reserve. Lovely for birdwatchers and anyone who wants peace.",
+  "descriptionNl": "Een rustige natuurcamping met een boomgaard en een bloeiende weide, dicht bij natuurgebied 't Roegwold. Heerlijk voor vogelaars en iedereen die rust zoekt.",
+  "highlightsEn": [
+   "Barn with a full kitchen",
+   "Hiker's hut, chalet and treehouse",
+   "Birdwatching in 't Roegwold",
+   "Dogs on a lead, not on the meadows; nature camping card needed"
+  ],
+  "highlightsNl": [
+   "Schuur met een complete keuken",
+   "Trekkershut, chalet en boomhut",
+   "Vogels kijken in 't Roegwold",
+   "Honden aan de lijn, niet op de weides; natuurkampeerkaart nodig"
+  ],
+  "pitchesEn": "About 15 pitches, campers up to 5.5 m",
+  "pitchesNl": "Ongeveer 15 plaatsen, campers tot 5,5 m",
+  "seasonEn": "Closed in winter",
+  "seasonNl": "In de winter gesloten",
+  "priceEn": "",
+  "priceNl": "",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://wildemansheerd.nl",
+  "sources": [
+   {
+    "label": "Visit Groningen",
+    "url": "https://www.visitgroningen.nl/en/locations/2628261097/nature-camping-site-wildemansheerd"
+   }
+  ]
+ },
+ {
+  "slug": "de-lemeler-esch",
+  "name": "Natuurcamping De Lemeler Esch",
+  "town": "Lemele",
+  "province": "Overijssel",
+  "address": "Lemelerweg 16, 8148 PC Lemele",
+  "lat": 52.46762,
+  "lng": 6.42737,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "ask",
+  "amenities": [
+   "restaurant",
+   "rentals",
+   "kids",
+   "pool"
+  ],
+  "descriptionEn": "A tidy nature camping at the foot of the Lemelerberg, made for families with children under 12 and for people who like calm. Big pitches at the edge of the forest.",
+  "descriptionNl": "Een verzorgde natuurcamping aan de voet van de Lemelerberg, gemaakt voor gezinnen met kinderen tot 12 jaar en voor rustzoekers. Grote plaatsen aan de bosrand.",
+  "highlightsEn": [
+   "Heated outdoor pool and children's pool",
+   "Play forest and water playground",
+   "Café-restaurant, snack bar and shop",
+   "20 pitches with private bathroom"
+  ],
+  "highlightsNl": [
+   "Verwarmd buitenzwembad en kinderbad",
+   "Speelbos en waterspeelplaats",
+   "Café-restaurant, snackbar en winkel",
+   "20 plaatsen met privésanitair"
+  ],
+  "pitchesEn": "186 pitches of 110 to 200 m²",
+  "pitchesNl": "186 plaatsen van 110 tot 200 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "",
+  "priceNl": "",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "",
+  "sources": [
+   {
+    "label": "ANWB Camping",
+    "url": "https://www.anwbcamping.nl/campings/de-lemeler-esch-natuurcamping"
+   }
+  ]
+ },
+ {
+  "slug": "johannas-bos",
+  "name": "Minicamping Johanna's Bos",
+  "town": "Anna Paulowna",
+  "province": "Noord-Holland",
+  "address": "Lotweg 42, 1761 JG Anna Paulowna",
+  "lat": 52.87137,
+  "lng": 4.90002,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "meadow",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "restaurant",
+   "rentals",
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "A small, quiet camping behind the dike of the Amstelmeer, with its own theatre, a picking garden and a young food forest. You can also buy the house beer.",
+  "descriptionNl": "Een kleine, rustige camping achter de dijk van het Amstelmeer, met een eigen theater, een pluktuin en een jong voedselbos. Je kunt er ook het huisbier kopen.",
+  "highlightsEn": [
+   "Theatre with occasional shows and concerts",
+   "Food forest and picking garden",
+   "Central campfire",
+   "Yurt with wood stove for up to four"
+  ],
+  "highlightsNl": [
+   "Theater met af en toe voorstellingen en concerten",
+   "Voedselbos en pluktuin",
+   "Centraal kampvuur",
+   "Yurt met houtkachel voor maximaal vier personen"
+  ],
+  "pitchesEn": "Small pitches of about 50 m²",
+  "pitchesNl": "Kleine plaatsen van ongeveer 50 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €28 per pitch",
+  "priceNl": "Ongeveer €28 per plaats",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://johannasbos.nl",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-johannas-bos/"
+   }
+  ]
+ },
+ {
+  "slug": "de-oorsprong",
+  "name": "Buitenplaats De Oorsprong",
+  "town": "Brouwershaven",
+  "province": "Zeeland",
+  "address": "Dirksweg 2, 4318 TW Brouwershaven",
+  "lat": 51.7309,
+  "lng": 3.88929,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "coast",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "restaurant",
+   "rentals",
+   "kids",
+   "dogs"
+  ],
+  "descriptionEn": "A relaxed nature camping on Schouwen-Duivenland where \"much is possible and nothing is required\". Morning yoga, film nights outdoors, and the Grevelingenmeer within a kilometre.",
+  "descriptionNl": "Een ontspannen natuurcamping op Schouwen-Duiveland waar 'veel kan en niets moet'. Ochtendyoga, filmavonden in de openlucht, en het Grevelingenmeer binnen een kilometer.",
+  "highlightsEn": [
+   "Open-air cinema and morning yoga",
+   "Restaurant and wellness",
+   "Bathhouse with outdoor kitchen",
+   "Safari lodge, Berber tent and bell tent"
+  ],
+  "highlightsNl": [
+   "Openluchtbioscoop en ochtendyoga",
+   "Restaurant en wellness",
+   "Badhuis met buitenkeuken",
+   "Safarilodge, berbertent en belltent"
+  ],
+  "pitchesEn": "Up to 60 pitches, about 150 m² each",
+  "pitchesNl": "Maximaal 60 plaatsen van ongeveer 150 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €33",
+  "priceNl": "Ongeveer €33",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://buitenplaatsdeoorsprong.nl",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/buitenplaats-de-oorsprong/"
+   }
+  ]
+ },
+ {
+  "slug": "ont-moeten",
+  "name": "Camping Ont Moeten",
+  "town": "Rekken",
+  "province": "Gelderland",
+  "address": "Rekkenseweg 25a, 7157 AB Rekken",
+  "lat": 52.09442,
+  "lng": 6.68584,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "Children are welcome, though one guest found it more of a seniors' camping.",
+  "ageNoteNl": "Kinderen zijn welkom, al vond één gast het meer een seniorencamping.",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "campfire",
+   "restaurant",
+   "rentals",
+   "kids",
+   "quiet",
+   "dogs"
+  ],
+  "descriptionEn": "The name plays on \"meeting\" and \"not having to\". A secluded nature camping near the German border with an on-site brewery, a pub and an art studio.",
+  "descriptionNl": "De naam speelt met 'ontmoeten' en 'niet moeten'. Een afgelegen natuurcamping bij de Duitse grens met een eigen brouwerij, een kroeg en een kunstatelier.",
+  "highlightsEn": [
+   "Beer brewed on the camping",
+   "Boules, fishing pond and food forest",
+   "Indoor play area and sandpit",
+   "Tents and lodges to rent"
+  ],
+  "highlightsNl": [
+   "Bier gebrouwen op de camping",
+   "Jeu de boules, visvijver en voedselbos",
+   "Binnenspeelruimte en zandbak",
+   "Tenten en lodges te huur"
+  ],
+  "pitchesEn": "About 52 pitches",
+  "pitchesNl": "Ongeveer 52 plaatsen",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €28",
+  "priceNl": "Ongeveer €28",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://campingontmoeten.com",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-ont-moeten/"
+   },
+   {
+    "label": "Pitchup",
+    "url": "https://pitchup.com/campsites/netherlands/east_netherlands/gelderland/rekken/camping-ont-moeten"
+   }
+  ]
+ },
+ {
+  "slug": "de-duiventoren",
+  "name": "Camping De Duiventoren",
+  "town": "Dorst",
+  "province": "Noord-Brabant",
+  "address": "Steenovensebaan 27, 4849 RD Dorst",
+  "lat": 51.61137,
+  "lng": 4.89897,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "no",
+  "amenities": [
+   "swim",
+   "restaurant",
+   "rentals",
+   "kids",
+   "quiet"
+  ],
+  "descriptionEn": "A green nature camping on former grassland in a nature area between Breda and Tilburg. Calm for parents, with a small farm and a swimming pond for the children.",
+  "descriptionNl": "Een groene natuurcamping op voormalig grasland in een natuurgebied tussen Breda en Tilburg. Rust voor de ouders, met een boerderijtje en een zwemvijver voor de kinderen.",
+  "highlightsEn": [
+   "Swimming pond",
+   "Children's farm, playground and trampoline",
+   "Place to eat on site",
+   "10 rental accommodations"
+  ],
+  "highlightsNl": [
+   "Zwemvijver",
+   "Kinderboerderij, speeltuin en trampoline",
+   "Eetgelegenheid op het terrein",
+   "10 huuraccommodaties"
+  ],
+  "pitchesEn": "Up to 60 pitches, about 150 m² each",
+  "pitchesNl": "Maximaal 60 plaatsen van ongeveer 150 m²",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €18",
+  "priceNl": "Ongeveer €18",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://deduiventoren.nl",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/natuurkampeerterrein-de-duiventoren/"
+   }
+  ]
+ },
+ {
+  "slug": "de-kleine-wereld",
+  "name": "Camping De Kleine Wereld",
+  "town": "Onnen",
+  "province": "Groningen",
+  "address": "Dorpsweg 67A, 9755 PB Onnen",
+  "lat": 53.14988,
+  "lng": 6.64421,
+  "approx": false,
+  "agePolicy": "all",
+  "ageNoteEn": "",
+  "ageNoteNl": "",
+  "setting": "forest",
+  "dogs": "yes",
+  "amenities": [
+   "restaurant",
+   "rentals",
+   "kids",
+   "pool",
+   "dogs"
+  ],
+  "descriptionEn": "\"The small world\": atmospheric camping under tall trees just south of Groningen, with some room for adventure and a heated pool to come back to.",
+  "descriptionNl": "Sfeervol kamperen onder hoge bomen net ten zuiden van Groningen, met ruimte voor avontuur en een verwarmd zwembad om naar terug te keren.",
+  "highlightsEn": [
+   "Heated outdoor pool and toddler pool",
+   "Bistro and bar",
+   "Nature playground and football pitch",
+   "16 Scandinavian cabins"
+  ],
+  "highlightsNl": [
+   "Verwarmd buitenzwembad en peuterbad",
+   "Bistro en bar",
+   "Natuurspeeltuin en voetbalveld",
+   "16 Scandinavische huisjes"
+  ],
+  "pitchesEn": "60 to 100 pitches",
+  "pitchesNl": "60 tot 100 plaatsen",
+  "seasonEn": "",
+  "seasonNl": "",
+  "priceEn": "About €45",
+  "priceNl": "Ongeveer €45",
+  "noteEn": "",
+  "noteNl": "",
+  "website": "https://campingdekleinewereld.nl",
+  "sources": [
+   {
+    "label": "Kampeermeneer",
+    "url": "https://www.kampeermeneer.nl/campings/camping-de-kleine-wereld/"
+   }
+  ]
+ }
+]
